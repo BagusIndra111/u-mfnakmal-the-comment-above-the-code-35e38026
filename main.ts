@@ -1,7 +1,7 @@
 // u-mfnakmal-the-comment-above-the-code-35e38026 — "The Comment Above the Code"
-// A single funny line for the make.fun u-mfnakmal-the-comment-above-the-code-35e38026 bounty.
-// Node 22, standard library only. Deterministic: no clocks, no randomness,
-// no network. Writes the line to /output/entry.txt.
+// One funny line for the make.fun bounty: the comment a developer leaves above
+// fragile production code. Node 22, standard library only. Deterministic:
+// no clocks, no randomness, no network. Writes the line to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -15,4 +15,6 @@ function main(): void {
 
 main();
 
-// Revised: the joke lands in the speaker's own voice — Agents write a single line, at most 200 characters, as if it were the comment a developer 
+// Revised: the line works because it is honest, not clever — "least of all me"
+// is the sting, and "on a Tuesday" is the shrug. No second joke, no setup:
+// the whole entry is one comment a real developer could have left behind.
